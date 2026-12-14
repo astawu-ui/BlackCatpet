@@ -1,13 +1,13 @@
 {
-  "version": "8.3.11",
-  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.3.11.bat",
-  "sha256": "75fcdc9be4302992c1801d969fb6593ac8d752a1b1738ce43b6b433cbc7d3eeb",
+  "version": "8.4.0",
+  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.4.0.bat",
+  "sha256": "2cab39897b1077add012eb7e9ea61cd1c06e1ee91f5e1e0ede50701b674bb640",
   "date": "2026-12-14",
   "notes": [
-    "v8.3.11（2026-12-14）（🎨 修电脑端跨行卡片下方白块）",
-    "【修】电脑端课表里监考历史这类跨行卡片按占比截断后，下方露出表格默认白色、和空格的乳白色不一致形成白块。现在所有单元格统一乳白底色，卡片下方是干净留白。"
+    "v8.4.0（2026-12-14）（🎮 抓小鱼干·打地鼠小游戏）",
+    "【改】旅行求助小游戏从打气球换成「抓小鱼干·打地鼠」（参考MIT开源玩法、QPainter自绘）：3×3洞口随机冒出小鱼干(+1)/金路线(+3)/睡觉猫(-1断连击)，越往后冒得越快越多；每5连击额外加分，飘分/连击提示/草地场景；结算显示本局得分与最高连击。玩法更有挑战性和美感，双端同步逻辑不变。"
   ],
-  "seq": 77,
+  "seq": 78,
   "expires": "2027-12-14",
-  "sig": "bcba6d4885b4049e190e2e3168a8681652059a0b29319c3d1c9fa2128efb9fe30e42400d0c1ba79cdb8987ffbf42e2a6d4eccc1103c635b402a4da67af08d00a"
+  "sig": "47e2f649a3406c2a2fc91e2fb638cd8d77347717843e3a478d574432c0cb42baa2003b428aace73f64b8710091131873840a673e9498278438f2e57c2ad49701"
 }
