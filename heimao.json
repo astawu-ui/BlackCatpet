@@ -1,13 +1,13 @@
 {
-  "version": "8.3.6",
-  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.3.6.bat",
-  "sha256": "01deecb73d62a4c8a5ee596522591e561231f3a256200e089c3af229d987f96d",
+  "version": "8.3.7",
+  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.3.7.bat",
+  "sha256": "4325522c64176cc4b238783bcb1350df03edae4e4bb906ca2fdca2a79f3daf34",
   "date": "2026-12-14",
   "notes": [
-    "v8.3.6（2026-12-14）（📐 跨行色块按时间占比截断，两端一致）",
-    "【改】连堂/自定义监考的色块不再死板盖满整节，按课程实际结束时刻在最后一节的占比截断：监考数学09:45-11:15盖到第四节75%、监考历史15:45-16:25盖到第八节25%，教研/社团正好到第九节末仍盖满。电脑端与手机小程序算法一致。"
+    "v8.3.7（2026-12-14）（🎈 打气球小游戏美化）",
+    "【改】旅行求助的小游戏重做：渐变天空场景 + 自绘彩色气球（高光/绳子）+ 点击爆裂+1飘字 + 连击提示 + 渐变进度条 + 胜负结算卡。事件卡也加了奖励徽章，风格与桌宠暖色纸感统一。"
   ],
-  "seq": 74,
+  "seq": 75,
   "expires": "2027-12-14",
-  "sig": "e6b1a59bd22ce817635b6733f98125089d97d383318588d361c21ab326a9d21adfd6e7927342c27d17d0863da7d42e6a8653261eb29a6243f8bf548e0921c307"
+  "sig": "5f05da8b137ef225a9e7edb1687316c479bf7e191bc8f11aca9cf82f7b0ede8ad9f2e3f9e2a600df7de11eaff0f6320131a274c865c8f303b2276677087b4d0e"
 }
