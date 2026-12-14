@@ -1,13 +1,14 @@
 {
-  "version": "8.3.7",
-  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.3.7.bat",
-  "sha256": "4325522c64176cc4b238783bcb1350df03edae4e4bb906ca2fdca2a79f3daf34",
+  "version": "8.3.8",
+  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.3.8.bat",
+  "sha256": "6317ca8404c1c138363de3b541a1ad38c82b8cf2591d8d58f0072ccf15b476a2",
   "date": "2026-12-14",
   "notes": [
-    "v8.3.7（2026-12-14）（🎈 打气球小游戏美化）",
-    "【改】旅行求助的小游戏重做：渐变天空场景 + 自绘彩色气球（高光/绳子）+ 点击爆裂+1飘字 + 连击提示 + 渐变进度条 + 胜负结算卡。事件卡也加了奖励徽章，风格与桌宠暖色纸感统一。"
+    "v8.3.8（2026-12-14）（🎈 小游戏降频 + 修小程序色块盖不准）",
+    "【改】旅行求助小游戏调低频次：触发概率从8%降到2%（15秒检查一次，平均约12.5分钟才触发一次），冷却从30分钟延长到2小时，一趟旅行最多打扰一两次。",
+    "【修】小程序课表跨行色块盖不准：卡片遗留的 margin-bottom:18rpx 撑破固定行高、grid-cell 的 overflow:hidden 把色块裁在本行内——两处都修掉，色块现在按占比正确盖住对应节次，与电脑端一致。"
   ],
-  "seq": 75,
+  "seq": 76,
   "expires": "2027-12-14",
-  "sig": "5f05da8b137ef225a9e7edb1687316c479bf7e191bc8f11aca9cf82f7b0ede8ad9f2e3f9e2a600df7de11eaff0f6320131a274c865c8f303b2276677087b4d0e"
+  "sig": "67b5a0174f21212d408bf8c4f1d69924ff7423e735a0cdc901be07dbd0fc7171dca06d3e589148b20a93c8162dc71e859a073635db2f88be9d98734f67f7de02"
 }
