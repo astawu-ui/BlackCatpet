@@ -1,13 +1,13 @@
 {
-  "version": "8.4.2",
-  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.4.2.bat",
-  "sha256": "40d6146cc4457aa0a021256d2752382ff3d168c0f61d6bc4cb8af2b30f4e77d8",
+  "version": "8.4.3",
+  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.4.3.bat",
+  "sha256": "6d9679c521863e3fbae41702eaf1d305249290bf888f2a501cb721888d54a3d0",
   "date": "2026-12-15",
   "notes": [
-    "v8.4.2（2026-12-15）（🎮 每趟旅行最多2次小游戏）",
-    "【改】嫌一趟旅行触发小游戏太频繁：新增每趟上限——同一趟旅行（按出发时间识别）最多弹2次，换新旅行自动清零。比单靠降概率更稳，长线旅行也不会反复打扰。两端同步。"
+    "v8.4.3（2026-12-15）（🔍 全面自检修复）",
+    "【修】限次计数可持久化——之前重启清零导致「每趟最多2次」失效；求助事件点了帮忙没打完会卡死不再弹，现在超时自动结算；畸形同步数据不再让检查崩溃；xlsx恶意超长行号不再冒泡到界面；下载路径../绕过堵上；删除同步不再被本地旧记录覆盖对端新编辑。"
   ],
-  "seq": 80,
+  "seq": 81,
   "expires": "2027-12-15",
-  "sig": "b7b3aa524b8a296919dec0a1f0dc5aefab34011b29d11a53f6380edc05259066692e50c411d86904291a5dfa94622f2e18fe5887c57da30690e0135b12b14005"
+  "sig": "a025af1b767aa99cdc41bff619cbf1cac12939c0b40947777d74c102605d97f45de3583201477c97fe4282d2e06e5ee003daa664a6025f4f37e1b2f9f45cb207"
 }
