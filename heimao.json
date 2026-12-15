@@ -1,13 +1,13 @@
 {
-  "version": "8.4.1",
-  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.4.1.bat",
-  "sha256": "335223f25c16a0ddf787981552e117de2ab39fbef7b27fa9c350331d97c4aa81",
+  "version": "8.4.2",
+  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.4.2.bat",
+  "sha256": "40d6146cc4457aa0a021256d2752382ff3d168c0f61d6bc4cb8af2b30f4e77d8",
   "date": "2026-12-15",
   "notes": [
-    "v8.4.1（2026-12-15）（💰 修求助事件显示「0金币」）",
-    "【修】旅行求助事件卡显示「完成可得 0 金币」：事件触发时没把奖励带进状态，事件卡读到空。现在触发时写入奖金；老事件按类型从事件库兜底。两端同步修复。"
+    "v8.4.2（2026-12-15）（🎮 每趟旅行最多2次小游戏）",
+    "【改】嫌一趟旅行触发小游戏太频繁：新增每趟上限——同一趟旅行（按出发时间识别）最多弹2次，换新旅行自动清零。比单靠降概率更稳，长线旅行也不会反复打扰。两端同步。"
   ],
-  "seq": 79,
+  "seq": 80,
   "expires": "2027-12-15",
-  "sig": "216a14c25dee65642bc595642125634c87f520c57660414344cc0b0510eebd4cdb1d1d766ccef67f5a8eb4af54d6742c58648d78b137fc6b13822e9474f4c70e"
+  "sig": "b7b3aa524b8a296919dec0a1f0dc5aefab34011b29d11a53f6380edc05259066692e50c411d86904291a5dfa94622f2e18fe5887c57da30690e0135b12b14005"
 }
