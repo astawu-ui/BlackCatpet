@@ -1,13 +1,13 @@
 {
-  "version": "8.4.3",
-  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.4.3.bat",
-  "sha256": "6d9679c521863e3fbae41702eaf1d305249290bf888f2a501cb721888d54a3d0",
-  "date": "2026-12-15",
+  "version": "8.4.4",
+  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.4.4.bat",
+  "sha256": "69a0c8ce429091e9ab200771bc2bed9e88096e59dac13446af4d969beb0bc765",
+  "date": "2026-12-16",
   "notes": [
-    "v8.4.3（2026-12-15）（🔍 全面自检修复）",
-    "【修】限次计数可持久化——之前重启清零导致「每趟最多2次」失效；求助事件点了帮忙没打完会卡死不再弹，现在超时自动结算；畸形同步数据不再让检查崩溃；xlsx恶意超长行号不再冒泡到界面；下载路径../绕过堵上；删除同步不再被本地旧记录覆盖对端新编辑。"
+    "v8.4.4（2026-12-16）（🏮 小游戏玩法跟事件一致）",
+    "【修】之前点「点亮灯笼」进去却是打地鼠土坑、标题写「抓小鱼干」。现在玩法/画面跟事件走：点亮灯笼=夜色场景里点🏮灯笼、河边抓鱼=水面点🐟、集市打气球=天空点🎈、沙滩捡贝壳=沙滩点🐚；标题也跟事件名一致。电脑端和手机端都改。"
   ],
-  "seq": 81,
-  "expires": "2027-12-15",
-  "sig": "a025af1b767aa99cdc41bff619cbf1cac12939c0b40947777d74c102605d97f45de3583201477c97fe4282d2e06e5ee003daa664a6025f4f37e1b2f9f45cb207"
+  "seq": 82,
+  "expires": "2027-12-16",
+  "sig": "eca2de79d3b7dcc41e2b98b6b9eee924fe5c8ff35a2eacdc0c0e939d5c7ed338ce37ed0be07a657e4f00324a8a02ec331161884ef076ee6fab8b8f874ff59304"
 }
