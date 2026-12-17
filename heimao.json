@@ -1,13 +1,13 @@
 {
-  "version": "8.4.5",
-  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.4.5.bat",
-  "sha256": "674d69728ca38fde9e9e3020dbc993344c9b386c9c6e45a0857af13a8061b5b7",
+  "version": "8.4.6",
+  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.4.6.bat",
+  "sha256": "e90b1f77bc95d8280640b8be46d928e5f17b3e7f76d5fd8bbc999df04607ace1",
   "date": "2026-12-17",
   "notes": [
-    "v8.4.5（2026-12-16）（🎯 小游戏降难度+界面美化）",
-    "【改】保留玩法前提下降难度：目标放大到90px、金色加分概率提高、打盹目标不再扣分只断连击、场上稳定保持3个目标不再越到后面越难、目标停留更久。界面丰富：加操作提示、渐变进度条、字体层级优化、目标弹出动画、飘分反馈。手机端同步：点中目标换位重生不再越点越少、加进度条/飘分/弹出动画。顺手修自检状态污染。"
+    "v8.4.6（2026-12-17）（👧 小小粥比猫大一点 + 独立缩放）",
+    "【改】小小粥默认调成猫的1.2倍大（老配置两只都58会自动提到58/69，只迁移一次）；滚轮落在谁身上就调谁、Shift+滚轮可单独调小小粥（旧版在小小粥身上滚却调猫，已修）；设置/菜单提示同步更新。"
   ],
-  "seq": 83,
+  "seq": 84,
   "expires": "2027-12-17",
-  "sig": "00c6fa80d29473fde64bea998ca7a1df7de93efc599bf0fbf953db4cb5bdb87f124aa904197147e5f1c64fd9f8c722158a22874595d981330934b0902fdcb900"
+  "sig": "c6e1a4d9703e8e04650dad478b6e4de1dda169ce9f31ec8823baf1a60caa46d37cea6cd3ea6e9e886fb60aeec6cffbaf39d6e1b534c65fccacfaa2509305820a"
 }
