@@ -1,13 +1,14 @@
 {
-  "version": "8.4.6",
-  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.4.6.bat",
-  "sha256": "e90b1f77bc95d8280640b8be46d928e5f17b3e7f76d5fd8bbc999df04607ace1",
-  "date": "2026-12-17",
+  "version": "8.4.7",
+  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.4.7.bat",
+  "sha256": "427b8db7b5009edac668b4e8c175c85bd2515e114c9d13f0a1c335c886a7991a",
+  "date": "2026-12-18",
   "notes": [
-    "v8.4.6（2026-12-17）（👧 小小粥比猫大一点 + 独立缩放）",
-    "【改】小小粥默认调成猫的1.2倍大（老配置两只都58会自动提到58/69，只迁移一次）；滚轮落在谁身上就调谁、Shift+滚轮可单独调小小粥（旧版在小小粥身上滚却调猫，已修）；设置/菜单提示同步更新。"
+    "v8.4.7（2026-12-18）（👘 25件新服饰上架 + 分层换装）",
+    "【新】形象商城新增25件：8套民族盛装（藏/彝/壮/满/印度纱丽/苏格兰/弗拉门戈/安第斯，118-128金、魅力21-25）+ 17件时尚单品（桃夭春信9件、琥珀星夜5件、精品配饰3件）。",
+    "【改】新增分层换装：单品可单件买、单件穿、同槽互斥、跨槽自由混搭，集齐还原整套；穿整套时单品自动让路。魅力按系列封顶不破100。换装tab/背包/商城全面支持单品。"
   ],
-  "seq": 84,
-  "expires": "2027-12-17",
-  "sig": "c6e1a4d9703e8e04650dad478b6e4de1dda169ce9f31ec8823baf1a60caa46d37cea6cd3ea6e9e886fb60aeec6cffbaf39d6e1b534c65fccacfaa2509305820a"
+  "seq": 85,
+  "expires": "2027-12-18",
+  "sig": "0de306f7db84c25ab74f9c2f5ba9851ab4dcf3970716ba972958d95a75599905ca0aa51d39486727a7b7d097e92a3c71e2dd0332658aa95e2f4452257d180b09"
 }
