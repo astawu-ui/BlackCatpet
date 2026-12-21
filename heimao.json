@@ -1,13 +1,14 @@
 {
-  "version": "8.4.9",
-  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.4.9.bat",
-  "sha256": "6d21862c6908e05cf354b930929cc0fdec114ea19d8cabe054314c6562637907",
-  "date": "2026-12-18",
+  "version": "8.5.0",
+  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.5.0.bat",
+  "sha256": "151c9dbec8ca4f933ff038aeb0e3089e89b18fc7b8a79d042228373c2d1306a8",
+  "date": "2026-12-21",
   "notes": [
-    "v8.4.9（2026-12-18）（🎁 致歉礼包调整为 3 套精品 + 200 金币）",
-    "【调】按你的要求，数据事故致歉礼包改为：3 套精品民族盛装（藏族/彝族/壮族）+ 200 金币，不再送分层单品，仍然只发一次。若你之前已升 v8.4.8 领过旧礼包，不会重复发放。"
+    "v8.5.0（2026-12-21）（🎖 纪念章进图鉴 + 消耗品用掉）",
+    "【改】旅行小游戏奖励的「旅途惊喜」改成🎖旅途纪念章，直接收进旅行图鉴（点亮的地点格子显示），不再往背包塞一个只能卖的物件。",
+    "【改】青草膏/精油/绵羊油/椰子皂这类消耗品，背包按钮从「收进形象背包」改成「🧴 用掉」（亲密度+2）；手链围巾等穿戴类仍可收进形象背包。两端同步。"
   ],
-  "seq": 87,
-  "expires": "2027-12-18",
-  "sig": "01ae39004c6b262edc682c22134760f670ce6765d6ec52778c7318e19baf029d9d55039731ccf5a6fd3280eae448212cd6e9ce2c9fb6b50df6ae9640e8b85c06"
+  "seq": 88,
+  "expires": "2027-12-21",
+  "sig": "0ab6889ecb6fcf4498be99fb032658e383198ef9f6d4bd8b82c94c761150794f0c833aa43dd0c73acc38f37cd625f40e6c8efc80bd9ae6fedb166940ccf8ab07"
 }
