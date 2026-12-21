@@ -1,14 +1,13 @@
 {
-  "version": "8.5.0",
-  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.5.0.bat",
-  "sha256": "151c9dbec8ca4f933ff038aeb0e3089e89b18fc7b8a79d042228373c2d1306a8",
+  "version": "8.5.1",
+  "url": "https://raw.githubusercontent.com/astawu-ui/BlackCatpet/main/%E9%BB%91%E7%8C%AB%E6%A1%8C%E5%AE%A0-%E5%AE%89%E8%A3%85%E7%A8%8B%E5%BA%8F-v8.5.1.bat",
+  "sha256": "d3e9211ccaa5b1f81da898d55433895690bb156f3b3cccdb0e5795a18607effb",
   "date": "2026-12-21",
   "notes": [
-    "v8.5.0（2026-12-21）（🎖 纪念章进图鉴 + 消耗品用掉）",
-    "【改】旅行小游戏奖励的「旅途惊喜」改成🎖旅途纪念章，直接收进旅行图鉴（点亮的地点格子显示），不再往背包塞一个只能卖的物件。",
-    "【改】青草膏/精油/绵羊油/椰子皂这类消耗品，背包按钮从「收进形象背包」改成「🧴 用掉」（亲密度+2）；手链围巾等穿戴类仍可收进形象背包。两端同步。"
+    "v8.5.1（2026-12-21）（🪙 小游戏奖励直接进金币钱包）",
+    "【改】旅行小游戏成功的奖励简化为纯金币、直接进系统钱包：取消「旅途纪念章」，不再往图鉴/背包塞物件。金币数值不变（打气球15/抓鱼12/点灯笼18/捡贝壳10）。历史已有的纪念章仍保留在图鉴里，只是不再新增。两端同步。"
   ],
-  "seq": 88,
+  "seq": 89,
   "expires": "2027-12-21",
-  "sig": "0ab6889ecb6fcf4498be99fb032658e383198ef9f6d4bd8b82c94c761150794f0c833aa43dd0c73acc38f37cd625f40e6c8efc80bd9ae6fedb166940ccf8ab07"
+  "sig": "a05daaca79b2f0aee0fcb04682bf948817cc26b4ed56e2e47d2ea86b2821394aa6815b83265a8561aa2d78cd2a92e3af9c10d6a2387230d9c8683ce4f04ee203"
 }
